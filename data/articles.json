@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T20:48:07.949Z",
+  "generatedAt": "2026-11-28T20:15:21.339Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,156 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-well-being-is-pneumonia-still-the",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Well Being: Is Pneumonia Still the Old Man’s Friend?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/well-being-is-pneumonia-still-the",
+      "image": "https://substackcdn.com/image/fetch/$s_!OmZP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dfb1832-4261-49f7-8127-92b14b6d90e5_1672x941.png",
+      "publishedAt": "2026-11-28T13:07:04.000Z",
+      "excerpt": "Who decides end-of-life care for the elderly?",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-friday-funnies-all-stuffed-up",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Friday Funnies: All Stuffed Up",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/friday-funnies-all-stuffed-up",
+      "image": "https://substackcdn.com/image/fetch/$s_!fH1B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49e18ffa-c69a-40dc-adfc-e0c7a0161618_1536x1024.png",
+      "publishedAt": "2026-11-27T15:28:44.000Z",
+      "excerpt": "when the turkey walks free",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-homesteading-thanksgiving-and-memories",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Homesteading: Thanksgiving and Memories of Home",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/homesteading-thanksgiving-and-memories",
+      "image": "https://substackcdn.com/image/fetch/$s_!72GD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe96c3ed7-2a83-419b-b576-6dbc018a8ac3_1756x1224.png",
+      "publishedAt": "2026-11-26T15:23:12.000Z",
+      "excerpt": "Giving thanks for so many gifts over time",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-the-chronic-rebellion-setting-the",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "The Chronic Rebellion: Setting the Historical Record Straight",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/the-chronic-rebellion-setting-the",
+      "image": "https://substackcdn.com/image/fetch/$s_!mIbz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb717259e-e333-4cdc-82ce-2df3e3b98fdc_1080x1080.png",
+      "publishedAt": "2026-11-25T14:22:01.000Z",
+      "excerpt": "A new book from the Brownstone Institute offering a comprehensive accounting of MAHA",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-godzilla-el-nino-is-coming-for-you",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Godzilla El Niño Is Coming for You",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/godzilla-el-nino-is-coming-for-you",
+      "image": "https://substackcdn.com/image/fetch/$s_!2eRU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2238c3cd-bc53-4de8-9141-9103634ca63d_1672x941.png",
+      "publishedAt": "2026-11-24T12:44:30.000Z",
+      "excerpt": "Apparently, even East Tennessee is not safe?",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-wikipedias-defamation-of-robert-malone",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Wikipedia’s Defamation of Robert Malone",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/wikipedias-defamation-of-robert-malone",
+      "image": "https://substackcdn.com/image/fetch/$s_!Z1KA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4cdb2e1-4a89-42c8-bfd5-4cbc632a45b7_1536x1024.png",
+      "publishedAt": "2026-11-23T14:44:29.000Z",
+      "excerpt": "A Deep Dive into Editorial Bias, Censorship, and Reputational Harm",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-sunday-strip-demon-spawn",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Sunday Strip: Demon Spawn",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/sunday-strip-demon-spawn",
+      "image": "https://substackcdn.com/image/fetch/$s_!K1Ho!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ab54d91-5e8c-4f46-9867-8ca9197f1c22_852x736.png",
+      "publishedAt": "2026-11-22T16:45:16.000Z",
+      "excerpt": "Do slugs, Teslas and incubus walk among us?",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-ai-is-changing-everything",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "AI is Changing Everything.",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/ai-is-changing-everything",
+      "image": "https://substackcdn.com/image/fetch/$s_!pUw8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53a4046a-3ad3-4e1e-bc76-b89319da8de8_1672x941.png",
+      "publishedAt": "2026-11-21T15:07:16.000Z",
+      "excerpt": "Are You Paying Attention?",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-friday-funnies-a-bullish-new-year",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Friday Funnies: A Bullish New Year?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/friday-funnies-a-bullish-new-year",
+      "image": "https://substackcdn.com/image/fetch/$s_!VPWG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0f93698-3613-48d7-842e-91823e1fe96a_828x786.png",
+      "publishedAt": "2026-11-20T15:46:21.000Z",
+      "excerpt": "Bulls and bears and crashes, oh my!",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-video-goes-live-at-6pm-who-funds",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "Video Goes Live at 6pm! Who Funds Alan Wilson?",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/video-goes-live-at-6pm-who-funds",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/_h4N7FlkZS0",
+      "publishedAt": "2026-11-19T21:39:49.000Z",
+      "excerpt": "To get a reminder to watch it live at 6 pm this evening, click the video below, then click “Notify Me.” Please also subscribe to our YouTube channel.",
+      "categories": [
+        "news"
+      ]
+    },
     {
       "id": "www-malone-news-p-cultural-appropriation-when-sharing",
       "sourceId": "malone",
@@ -292,36 +442,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-sunday-strip-a-rose-by-any-other",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Sunday Strip: A Rose by Any Other Name...",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/sunday-strip-a-rose-by-any-other",
-      "image": "https://substackcdn.com/image/fetch/$s_!W-8o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc166975-ee3e-423e-978c-2aa957fcbf30_1320x947.jpeg",
-      "publishedAt": "2026-11-08T11:45:43.000Z",
-      "excerpt": "FFOK CUF",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-notes-on-my-brownstone-annual-conference",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Notes on my Brownstone Annual Conference Speech (to a sold out crowd)",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/notes-on-my-brownstone-annual-conference",
-      "image": "https://substackcdn.com/image/fetch/$s_!jCvG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e2a4325-52cb-441e-b66d-7c1850e286ec_1774x887.png",
-      "publishedAt": "2026-11-07T20:20:29.000Z",
-      "excerpt": "Address by Robert Malone, Saturday 07 November 2026",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-the-reckoning-for-congressman-joe",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -334,21 +454,6 @@
       "excerpt": "Today, we’re diving into a remarkable political moment in South Carolina, where Congressman Joe Wilson faces an unexpected challenge in his re-election bid.",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-friday-funnies-winter-is-coming",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Friday Funnies: Winter is Coming",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/friday-funnies-winter-is-coming",
-      "image": "https://substackcdn.com/image/fetch/$s_!6vg5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7b0edf3-44d1-47bf-86f4-9382afa9aa1a_850x714.png",
-      "publishedAt": "2026-11-06T14:22:59.000Z",
-      "excerpt": "Are you ready?",
-      "categories": [
-        "commentary"
       ]
     },
     {
@@ -382,51 +487,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-why-is-the-government-still-killing",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Why is The Government Still Killing Chickens?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/why-is-the-government-still-killing",
-      "image": "https://substackcdn.com/image/fetch/$s_!MalH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa802cbc5-3411-4dcf-8848-d0fd6d81987f_1672x941.png",
-      "publishedAt": "2026-11-05T16:35:33.000Z",
-      "excerpt": "After billions spent fighting H5N1, where are the disease-resistant birds?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-trump-lost-the-election-conservatism",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Trump Lost the Election. Conservatism Wasn’t on the Ballot.",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/trump-lost-the-election-conservatism",
-      "image": "https://substackcdn.com/image/fetch/$s_!wlD0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d2b0361-7008-4fd9-9785-e09f9d2e88fd_1672x941.png",
-      "publishedAt": "2026-11-04T18:06:59.000Z",
-      "excerpt": "What just happened, why, and where to go from here?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-maha-at-the-crossroads",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "MAHA at the Crossroads",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/maha-at-the-crossroads",
-      "image": "https://substackcdn.com/image/fetch/$s_!H0H5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2eed4e6-4dd7-4f02-92dc-8207a052c5c7_1672x941.png",
-      "publishedAt": "2026-11-03T17:21:44.000Z",
-      "excerpt": "From Baby Formula Reform to Kennedy’s Political Future",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-from-new-york-to-south-carolina-an",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -442,21 +502,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-how-the-wests-climate-policies-became",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "How the West's Climate Policies Became the CCP's Cash Machine",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/how-the-wests-climate-policies-became",
-      "image": "https://substackcdn.com/image/fetch/$s_!oy0v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68d3b73a-aa31-4e6f-9200-eed96c47aafd_1672x941.png",
-      "publishedAt": "2026-11-03T14:09:39.000Z",
-      "excerpt": "The Carbon Credit racket",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-we-were-never-going-to-vote-for-her",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -469,36 +514,6 @@
       "excerpt": "The man behind the Norman write-in speaks out",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-the-tech-boys-new-religions-when",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "The Tech Boys’ New Religions: When AI Becomes God",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/the-tech-boys-new-religions-when",
-      "image": "https://substackcdn.com/image/fetch/$s_!EnGY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6457bf5-7c47-4094-bdb8-5b6c406095f0_1671x941.png",
-      "publishedAt": "2026-11-02T13:29:35.000Z",
-      "excerpt": "How people are finding faith, purpose, and the promise of salvation in artificial intelligence.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-sunday-strip-293",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Sunday Strip: I Don’t Always Ruin Things,",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/sunday-strip-293",
-      "image": "https://substackcdn.com/image/fetch/$s_!TKyy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b53311e-5f22-420d-873e-93a4e3b9c496_1671x941.png",
-      "publishedAt": "2026-11-01T15:57:50.000Z",
-      "excerpt": "But when I do...",
-      "categories": [
-        "commentary"
       ]
     },
     {
@@ -662,21 +677,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!bh37!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F562099d1-fc47-435d-832a-99cecef011b1_2048x768.png",
       "publishedAt": "2026-09-09T19:44:16.000Z",
       "excerpt": "This article is the sixth installment in a series examining the sources of dark money associated with the Darline Graham family.",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-recycled-how-sc-reused-a-bill-built",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "Recycled: How SC Reused a Bill Built to Silence Critics to Move $350 Million in Pork",
-      "dek": null,
-      "author": "Alaina Stone",
-      "url": "https://unitedpatriotsalliance.substack.com/p/recycled-how-sc-reused-a-bill-built",
-      "image": "https://substackcdn.com/image/fetch/$s_!rDPM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dc373be-7331-40f1-bc56-4e4f8ece6b91_1616x1080.jpeg",
-      "publishedAt": "2026-09-03T20:14:06.000Z",
-      "excerpt": "Last year, we warned you about H.3305, a bill that would shield politicians from their critics.",
       "categories": [
         "news"
       ]
@@ -991,7 +991,7 @@
       "url": "https://www.merissahansen.com/p/houston-city-council-approves-limits",
       "image": "https://substackcdn.com/image/fetch/$s_!7mMh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F953be3e6-d891-4e04-bd85-18fd5053a605_1290x983.jpeg",
       "publishedAt": "2026-04-15T15:45:54.000Z",
-      "excerpt": "Houston City Council passed an ordinance on April 8, 2026, by a 12-5 vote that restricts the Houston Police Department’s cooperation with U.S.",
+      "excerpt": "Houston City Council passed an ordinance on April 8, 2026, by a 12-5 vote that restricts the Houston Police Department’s cooperation with U.S. Immigration and Customs Enforcement.",
       "categories": [
         "news"
       ]
@@ -1036,7 +1036,7 @@
       "url": "https://www.merissahansen.com/p/anthropics-claude-ai-faces-pentagon",
       "image": "https://substackcdn.com/image/fetch/$s_!VmKL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9bff3ef-cfc1-4556-b23f-861a8bd6e462_399x501.jpeg",
       "publishedAt": "2026-02-27T17:47:28.000Z",
-      "excerpt": "Anthropic, the company behind the Claude large language model, is engaged in a tense standoff with the U.S.",
+      "excerpt": "Anthropic, the company behind the Claude large language model, is engaged in a tense standoff with the U.S. Department of Defense (DoD), also referred to in some recent communications as the Department of War.",
       "categories": [
         "news"
       ]
