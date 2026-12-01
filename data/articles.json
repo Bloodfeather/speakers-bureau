@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:15:21.339Z",
+  "generatedAt": "2026-12-01T02:20:16.240Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-five-years-of-substack-seven-years",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Five Years of Substack, Seven Years of Upheaval",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/five-years-of-substack-seven-years",
+      "image": "https://substackcdn.com/image/fetch/$s_!omRI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cb928ae-4bd3-4a37-a7f2-f9dacbeb537c_1672x941.png",
+      "publishedAt": "2026-11-30T17:10:16.000Z",
+      "excerpt": "Lessons learned along the way: The Price and Benefits of Independence",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-sunday-strip-youll-shoot-your-eye",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Sunday Strip: “You’ll shoot your eye out”",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/sunday-strip-youll-shoot-your-eye",
+      "image": "https://substackcdn.com/image/fetch/$s_!KoG1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4405a72f-7f80-4685-9ed4-1c8cb44e53b7_1536x1024.png",
+      "publishedAt": "2026-11-29T16:10:28.000Z",
+      "excerpt": "The modern mythos of Xmas",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-well-being-is-pneumonia-still-the",
       "sourceId": "malone",
@@ -407,36 +437,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!flh9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F453573bf-c82a-4fc0-b56a-b8cb0927ce52_1672x941.png",
       "publishedAt": "2026-11-11T14:58:42.000Z",
       "excerpt": "Roundup Failed. Superweeds Won. Big Ag Keeps Profiting.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-well-being-your-fat-cells-remember",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Well Being: Your Fat Cells Remember Being Fat",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/well-being-your-fat-cells-remember",
-      "image": "https://substackcdn.com/image/fetch/$s_!OtXp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F19af824b-12e7-45c2-b7cd-a93b9f9d9262_1672x941.png",
-      "publishedAt": "2026-11-10T12:44:44.000Z",
-      "excerpt": "But, significant, longterm weight loss is possible",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-did-susie-wiles-really-block-maha",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Did Susie Wiles Really Block MAHA?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/did-susie-wiles-really-block-maha",
-      "image": "https://substackcdn.com/image/fetch/$s_!lIsM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0d302d9-97a3-45f0-8fb9-a94c890697e4_2388x1258.png",
-      "publishedAt": "2026-11-09T18:08:23.000Z",
-      "excerpt": "Audio Version:",
       "categories": [
         "commentary"
       ]
