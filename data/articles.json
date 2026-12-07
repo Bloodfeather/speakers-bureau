@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:20:16.240Z",
+  "generatedAt": "2026-12-07T08:23:50.018Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,186 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-sunday-strip-the-good-the-bad-and",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Sunday Strip: The Good, the Bad and the Woke:",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/sunday-strip-the-good-the-bad-and",
+      "image": "https://substackcdn.com/image/fetch/$s_!PHtH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F958a8c33-9f2c-4b2a-a1ad-5e5b102cbab0_898x476.png",
+      "publishedAt": "2026-12-06T14:59:50.000Z",
+      "excerpt": "The Battle Over John Wayne",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-absolutely-fabulous-joanna-lumleys",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Absolutely Fabulous: Joanna Lumley’s Travelogues",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/absolutely-fabulous-joanna-lumleys",
+      "image": "https://substackcdn.com/image/fetch/$s_!I5ZI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4cc0ff3d-cbe6-407b-a5f1-7fb7db976ac0_1752x897.png",
+      "publishedAt": "2026-12-05T16:35:39.000Z",
+      "excerpt": "Television Worth Watching - A Lifetime of Adventure",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-investigating-alan-wilson-lee-granades",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "Investigating Alan Wilson: Lee Granade's Story",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/investigating-alan-wilson-lee-granades",
+      "image": null,
+      "publishedAt": "2026-12-05T13:30:53.000Z",
+      "excerpt": "Uncovering the Dark Side of Politics in South Carolina",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-mrna-vaccines-and-the-erosion-of",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "mRNA Vaccines and the Erosion of FDA Regulatory Integrity",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/mrna-vaccines-and-the-erosion-of",
+      "image": "https://substackcdn.com/image/fetch/$s_!TRVD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2264927b-f29c-4684-83c2-d65d21b420e7_3104x1796.png",
+      "publishedAt": "2026-12-04T21:23:37.000Z",
+      "excerpt": "Undisclosed quality standards, financial conflicts of interest, and the urgent need for retrospective accountability.",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-james-perloff-on-cyberattacks-iran",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "James Perloff on Cyberattacks, Iran, the Economy & the Great Reset",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/james-perloff-on-cyberattacks-iran",
+      "image": null,
+      "publishedAt": "2026-12-04T18:22:12.000Z",
+      "excerpt": "Unpacking Shadows of Power with James Perloff",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-friday-funnies-hacknot-hacked",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Friday Funnies: Hacked/Not Hacked -",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/friday-funnies-hacknot-hacked",
+      "image": "https://substackcdn.com/image/fetch/$s_!Z--f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31cefbcc-2435-4b25-81b3-c3e8760124f3_832x746.png",
+      "publishedAt": "2026-12-04T15:47:10.000Z",
+      "excerpt": "Just ask the AI.",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-follow-the-money-inside-maha-actions",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Follow the Money: Inside MAHA Action's First Tax Return",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/follow-the-money-inside-maha-actions",
+      "image": "https://substackcdn.com/image/fetch/$s_!Ju2J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3544d806-ef12-49ed-94f8-9f4d359d09c8_1672x941.png",
+      "publishedAt": "2026-12-03T20:40:10.000Z",
+      "excerpt": "The Business of MAHA™: Follow the Money",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-hhs-and-usda-are-redefining-ultra",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "HHS and USDA Are Redefining Ultra-Processed Foods at the Expense of America's Health",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/hhs-and-usda-are-redefining-ultra",
+      "image": "https://substackcdn.com/image/fetch/$s_!el5o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F933fcece-165c-4984-8087-58e7dcd5d8e0_3132x1796.png",
+      "publishedAt": "2026-12-03T17:04:16.000Z",
+      "excerpt": "How industry lobbying, regulatory loopholes and a new government definition will undermine the promise of MAHA.",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-live-at-6pm-the-illuminati-aspen",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "Live at 6pm! The Illuminati, Aspen Institute and South Carolina Politics with Evan Mulch",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/live-at-6pm-the-illuminati-aspen",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/cmzw0hPk8Fk",
+      "publishedAt": "2026-12-02T20:49:24.000Z",
+      "excerpt": "To get a reminder when the new video is live, click the video below, then click “Notify Me.” If you haven’t yet, please subscribe to our YouTube channel.",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-ai-and-the-erosion-of-the-physician",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "AI and the Erosion of the Physician-Patient Relationship",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/ai-and-the-erosion-of-the-physician",
+      "image": "https://substackcdn.com/image/fetch/$s_!z01w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F197eda5c-a87e-455d-90e4-c56a2d013579_2464x1472.png",
+      "publishedAt": "2026-12-02T17:10:39.000Z",
+      "excerpt": "Corporate AI: Control Without Consent or Accountability",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-new-video-airing-soon-goethe-the",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "New Video Airing Soon: Goethe, the Illuminati and the Origins of the Aspen Institute",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/new-video-airing-soon-goethe-the",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/DURAHbpNRyU",
+      "publishedAt": "2026-12-01T21:04:18.000Z",
+      "excerpt": "To get a reminder to watch the new video, click the video below, then click “Notify Me.” If you haven’t yet, please subscribe to our YouTube channel.",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-homesteading-emu-watch",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Homesteading: Emu Watch",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/homesteading-emu-watch",
+      "image": "https://substackcdn.com/image/fetch/$s_!N12H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F330c02d0-28ba-469f-85ab-1793fdba2bf7_1480x1114.png",
+      "publishedAt": "2026-12-01T14:58:44.000Z",
+      "excerpt": "Foxes guarding the hen house",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-five-years-of-substack-seven-years",
       "sourceId": "malone",
@@ -277,66 +457,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-obituary-heidi-overtons-fda-career",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "OBITUARY: HEIDI OVERTON'S FDA CAREER",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/obituary-heidi-overtons-fda-career",
-      "image": "https://substackcdn.com/image/fetch/$s_!MkqK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F833ddd4c-a16c-4586-9e7f-777f6e85f915_1536x1024.png",
-      "publishedAt": "2026-11-18T12:40:01.000Z",
-      "excerpt": "The end came none too soon.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-modernas-new-mrna-flu-shot-is-the",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Moderna’s New mRNA Flu Shot: Is the Risk Worth the Benefit?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/modernas-new-mrna-flu-shot-is-the",
-      "image": "https://substackcdn.com/image/fetch/$s_!E5M0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fd066c1-9fb5-4df3-a9e0-f6ed789d648b_1536x1024.png",
-      "publishedAt": "2026-11-17T19:03:33.000Z",
-      "excerpt": "One in 15 seniors experienced severe systemic reactions. Where is the evidence of better protection?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-the-coming-age-of-instability-are",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "The Coming Age of Instability: Are You Prepared?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/the-coming-age-of-instability-are",
-      "image": "https://substackcdn.com/image/fetch/$s_!eV3N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6759e360-9208-4f7a-88ea-eb60ca711b3a_1672x941.png",
-      "publishedAt": "2026-11-16T14:31:05.000Z",
-      "excerpt": "Government corruption, fragile infrastructure, and the ten essentials of preparedness for an uncertain future.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-sunday-strip-monitoring-the-situation",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Sunday Strip: “Monitoring the Situation”",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/sunday-strip-monitoring-the-situation",
-      "image": "https://substackcdn.com/image/fetch/$s_!QAeR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb15957d9-bec3-4202-8ef2-fae5fa9cc759_856x636.png",
-      "publishedAt": "2026-11-15T14:29:26.000Z",
-      "excerpt": "To keep you in the dark.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-new-video-airs-this-morning-with",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -349,51 +469,6 @@
       "excerpt": "South Carolina’s Election Wake-Up Call: Voter Frustration with GOP Leadership",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-friendship-freedom-and-a-little-rebellion",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Friendship, Freedom, and a Little Rebellion in Rural Virginia",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/friendship-freedom-and-a-little-rebellion",
-      "image": "https://substackcdn.com/image/fetch/$s_!WCQO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32fe246c-27de-46cc-b8b6-e32bd3fda0f2_1018x578.png",
-      "publishedAt": "2026-11-14T14:15:51.000Z",
-      "excerpt": "From COVID rebellion to lasting friendships, homesteading, and freedom.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-friday-funnies-the-american-way",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Friday Funnies: The American Way?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/friday-funnies-the-american-way",
-      "image": "https://substackcdn.com/image/fetch/$s_!dNuP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32beb035-4ced-4679-a1ff-2ffd3fabfdd3_820x674.png",
-      "publishedAt": "2026-11-13T16:11:02.000Z",
-      "excerpt": "There’s a fly in my soup.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-the-handcuffs-are-off-now-what-secretary",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "The Handcuffs Are Off. Now What, Secretary Kennedy?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/the-handcuffs-are-off-now-what-secretary",
-      "image": "https://substackcdn.com/image/fetch/$s_!nv0G!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbe59a1c-6080-42b3-bad4-e0040453cc6a_1672x941.png",
-      "publishedAt": "2026-11-12T19:11:57.000Z",
-      "excerpt": "MAHA, Congress, and the Washington Influence Machine",
-      "categories": [
-        "commentary"
       ]
     },
     {
@@ -424,21 +499,6 @@
       "excerpt": "Video summary:",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-the-roundup-disaster",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "The Roundup Disaster:",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/the-roundup-disaster",
-      "image": "https://substackcdn.com/image/fetch/$s_!flh9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F453573bf-c82a-4fc0-b56a-b8cb0927ce52_1672x941.png",
-      "publishedAt": "2026-11-11T14:58:42.000Z",
-      "excerpt": "Roundup Failed. Superweeds Won. Big Ag Keeps Profiting.",
-      "categories": [
-        "commentary"
       ]
     },
     {
@@ -619,66 +679,6 @@
       "excerpt": "The man behind Palm Beach County’s record investment in genocide",
       "categories": [
         "commentary"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-birds-of-a-liberal-feather-flock",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "Birds of a Liberal Feather Flock Together: The ACLU Goes to Bat for Howard Knapp",
-      "dek": null,
-      "author": "Alaina Stone",
-      "url": "https://unitedpatriotsalliance.substack.com/p/birds-of-a-liberal-feather-flock",
-      "image": "https://substackcdn.com/image/fetch/$s_!Lia4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67787c1b-b3ef-4736-94b2-379d45eed972_1616x1080.jpeg",
-      "publishedAt": "2026-10-01T18:00:46.000Z",
-      "excerpt": "One year to the day after the South Carolina Election Commission (SEC) board voted 3-2 behind closed doors to fire Executive Director Howard “Howie” Knapp, the American Civil Liberties Union (ACLU) of South Carolina went to court on his behalf.",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-the-trajectory-that-hillary-clinton",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "The Trajectory That Hillary Clinton and the CFR Want Us On",
-      "dek": null,
-      "author": "Evan Mulch",
-      "url": "https://unitedpatriotsalliance.substack.com/p/the-trajectory-that-hillary-clinton",
-      "image": null,
-      "publishedAt": "2026-10-01T17:38:04.000Z",
-      "excerpt": "Watch now (2 mins) | Learn more by going to the archive tab on UnitedPatriotsAlliance.Substack.com and typing “CFR” in the search box.",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-qatar-carolina-how-nelson-mullins",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "Qatar Carolina: How Nelson Mullins Law Firm and Darline Graham’s Network Established Islamic Dominance Over USC",
-      "dek": null,
-      "author": "Evan Mulch",
-      "url": "https://unitedpatriotsalliance.substack.com/p/qatar-carolina-how-nelson-mullins",
-      "image": "https://substackcdn.com/image/fetch/$s_!Q0dP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde62dbce-05ee-4b1d-bc7c-b4665811dba9_2056x765.png",
-      "publishedAt": "2026-09-29T19:01:29.000Z",
-      "excerpt": "Please visit unitedpatriotsalliance.substack.com/t/darline and read our previous articles to better understand this infographic.",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-qatari-money-and-the-neoconservative",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "Qatari Money and the Neoconservative Machine: Andrew King’s Influence on Darline Graham",
-      "dek": null,
-      "author": "Evan Mulch",
-      "url": "https://unitedpatriotsalliance.substack.com/p/qatari-money-and-the-neoconservative",
-      "image": "https://substackcdn.com/image/fetch/$s_!bh37!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F562099d1-fc47-435d-832a-99cecef011b1_2048x768.png",
-      "publishedAt": "2026-09-09T19:44:16.000Z",
-      "excerpt": "This article is the sixth installment in a series examining the sources of dark money associated with the Darline Graham family.",
-      "categories": [
-        "news"
       ]
     },
     {
