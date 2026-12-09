@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:23:50.018Z",
+  "generatedAt": "2026-12-09T11:36:22.340Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,66 @@
     }
   ],
   "articles": [
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-south-carolinas-equal-protection",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "South Carolina’s Equal Protection Resolution: Mark Corral on the Goal of Ending Abortion",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/south-carolinas-equal-protection",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/TyZESJSItJQ",
+      "publishedAt": "2026-12-08T20:47:00.000Z",
+      "excerpt": "Uniting for Life: The Call for Abortion Abolition in South Carolina",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-americas-censorship-machine",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "America’s Censorship Machine",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/americas-censorship-machine",
+      "image": "https://substackcdn.com/image/fetch/$s_!YDlQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb7b8175-418e-4539-ace0-9d0453358c66_1672x941.png",
+      "publishedAt": "2026-12-08T16:53:19.000Z",
+      "excerpt": "Seven years of government surveillance, taxpayer-funded propaganda, political profiling and the pursuit of justice.",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-from-the-bavarian-illuminati-to-south",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "From the Bavarian Illuminati to South Carolina Politics: Examining the Influence of the Aspen Institute",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/from-the-bavarian-illuminati-to-south",
+      "image": "https://substackcdn.com/image/fetch/$s_!ercG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c1619ce-d964-459c-b5ed-c6a09e2e29f3_1672x941.png",
+      "publishedAt": "2026-12-08T13:36:16.000Z",
+      "excerpt": "A four-part United Patriots Alliance investigative video series explores the political networks, philosophical foundations, and historical influences behind one of America’s most prominent leadership development organizations.",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-south-carolinas-parental-rights-bill",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "South Carolina’s Parental Rights Bill: What Parents Should Know",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/south-carolinas-parental-rights-bill",
+      "image": null,
+      "publishedAt": "2026-12-07T15:05:48.000Z",
+      "excerpt": "Understanding South Carolina’s Parental Rights Bill",
+      "categories": [
+        "news"
+      ]
+    },
     {
       "id": "www-malone-news-p-sunday-strip-the-good-the-bad-and",
       "sourceId": "malone",
@@ -427,21 +487,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-cultural-appropriation-when-sharing",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "“Cultural Appropriation”: When Sharing Became Stealing",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/cultural-appropriation-when-sharing",
-      "image": "https://substackcdn.com/image/fetch/$s_!NSst!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98d8a652-a935-4e55-8743-ca0169e51c12_1536x1024.png",
-      "publishedAt": "2026-11-19T15:42:25.000Z",
-      "excerpt": "The Hypocrisy of Who Gets to Borrow",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-upa-news-briefing-airs-at-7pm-est",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -617,51 +662,6 @@
       "image": null,
       "publishedAt": "2026-10-15T21:07:45.000Z",
       "excerpt": "To help stop the political weaponization of labels, please let others know that you publicly stand against racial supremacy.",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-abortions-after-dark-inside-the-palmetto",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "Abortions After Dark: Inside the Palmetto State Abortion Fund",
-      "dek": null,
-      "author": "Alaina Stone",
-      "url": "https://unitedpatriotsalliance.substack.com/p/abortions-after-dark-inside-the-palmetto",
-      "image": "https://substackcdn.com/image/fetch/$s_!5UU4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd8f4203c-0781-4ed6-863a-b2a5555aa8f8_6000x4000.jpeg",
-      "publishedAt": "2026-10-14T18:09:22.000Z",
-      "excerpt": "The Abortion Fund That Outgrew the Heartbeat Law",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-inside-south-carolina-gop-corruption",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "Inside South Carolina GOP Corruption, Defiance, and the Fight for Liberty with Bob Fetterly",
-      "dek": null,
-      "author": "Evan Mulch",
-      "url": "https://unitedpatriotsalliance.substack.com/p/inside-south-carolina-gop-corruption",
-      "image": null,
-      "publishedAt": "2026-10-07T17:59:10.000Z",
-      "excerpt": "Summary of Video",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-from-liberty-to-leviathan-the-rise",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "From Liberty To Leviathan: The Rise Of The Administrative State",
-      "dek": null,
-      "author": "Evan Mulch",
-      "url": "https://unitedpatriotsalliance.substack.com/p/from-liberty-to-leviathan-the-rise",
-      "image": null,
-      "publishedAt": "2026-10-07T15:26:50.000Z",
-      "excerpt": "Dear Patriots,",
       "categories": [
         "news"
       ]
