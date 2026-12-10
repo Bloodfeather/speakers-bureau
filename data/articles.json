@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:36:22.340Z",
+  "generatedAt": "2026-12-10T03:20:39.194Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-breaking-the-cia-and-the-corruption",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Breaking: The CIA and the Corruption of American Science - Havana syndrome",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/breaking-the-cia-and-the-corruption",
+      "image": "https://substackcdn.com/image/fetch/$s_!lTkQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1bee3c27-76dd-4314-b8d4-eb7946589059_1672x941.png",
+      "publishedAt": "2026-12-09T16:10:41.000Z",
+      "excerpt": "From controlling scientific discourse to controlling scientific research",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "unitedpatriotsalliance-substack-com-p-south-carolinas-equal-protection",
       "sourceId": "unitedpatriotsalliance",
@@ -452,21 +467,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!pUw8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53a4046a-3ad3-4e1e-bc76-b89319da8de8_1672x941.png",
       "publishedAt": "2026-11-21T15:07:16.000Z",
       "excerpt": "Are You Paying Attention?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-friday-funnies-a-bullish-new-year",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Friday Funnies: A Bullish New Year?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/friday-funnies-a-bullish-new-year",
-      "image": "https://substackcdn.com/image/fetch/$s_!VPWG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0f93698-3613-48d7-842e-91823e1fe96a_828x786.png",
-      "publishedAt": "2026-11-20T15:46:21.000Z",
-      "excerpt": "Bulls and bears and crashes, oh my!",
       "categories": [
         "commentary"
       ]
