@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:20:39.194Z",
+  "generatedAt": "2026-12-10T22:55:09.157Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-state-ag-refuses-to-enforce-gender",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "State AG Refuses to Enforce Gender Specific Bathroom Law",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/state-ag-refuses-to-enforce-gender",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/oMe43NJMT20",
+      "publishedAt": "2026-12-10T21:42:18.000Z",
+      "excerpt": "Understanding the Parental Rights Bill: Insights from Amanda Hovis",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-the-dario-psyop-welcome-to-the-new",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "The Dario Psyop - Welcome to the New Normal",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/the-dario-psyop-welcome-to-the-new",
+      "image": "https://substackcdn.com/image/fetch/$s_!8Ugx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3241f300-ad74-4042-b2be-2d99a4e98af4_994x800.png",
+      "publishedAt": "2026-12-10T15:01:49.000Z",
+      "excerpt": "“And You May Ask Yourself, Well, How Did We Get Here???”",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-breaking-the-cia-and-the-corruption",
       "sourceId": "malone",
@@ -457,21 +487,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-ai-is-changing-everything",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "AI is Changing Everything.",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/ai-is-changing-everything",
-      "image": "https://substackcdn.com/image/fetch/$s_!pUw8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53a4046a-3ad3-4e1e-bc76-b89319da8de8_1672x941.png",
-      "publishedAt": "2026-11-21T15:07:16.000Z",
-      "excerpt": "Are You Paying Attention?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-video-goes-live-at-6pm-who-funds",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -647,21 +662,6 @@
       "image": null,
       "publishedAt": "2026-10-21T15:02:01.000Z",
       "excerpt": "Equal Protection South Carolina website: https://www.equalprotectionsc.org/",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-the-politically-weaponized-labeling-58c",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "The Politically Weaponized Labeling Strategy: Turning Conservatives Into \"Extremists\"",
-      "dek": null,
-      "author": "United Patriots Alliance",
-      "url": "https://unitedpatriotsalliance.substack.com/p/the-politically-weaponized-labeling-58c",
-      "image": null,
-      "publishedAt": "2026-10-15T21:07:45.000Z",
-      "excerpt": "To help stop the political weaponization of labels, please let others know that you publicly stand against racial supremacy.",
       "categories": [
         "news"
       ]
