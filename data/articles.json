@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:55:09.157Z",
+  "generatedAt": "2026-12-12T09:41:03.807Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-we-taught-the-cia-all-it-knows",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "“We Taught the CIA All It Knows”",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/we-taught-the-cia-all-it-knows",
+      "image": "https://substackcdn.com/image/fetch/$s_!iBly!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Febc944b8-1201-4552-8601-eb4d637174e4_1672x941.png",
+      "publishedAt": "2026-12-11T21:06:27.000Z",
+      "excerpt": "Andrew Bridgen on British soft power, and what the State Department’s own files show",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-friday-funnies-dont-look-now",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Friday Funnies: Don’t Look Now!",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/friday-funnies-dont-look-now",
+      "image": "https://substackcdn.com/image/fetch/$s_!ze8k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faea7da40-6ebd-478b-adcd-6215df791d1c_1672x941.png",
+      "publishedAt": "2026-12-11T17:33:44.000Z",
+      "excerpt": "Winter is coming",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "unitedpatriotsalliance-substack-com-p-state-ag-refuses-to-enforce-gender",
       "sourceId": "unitedpatriotsalliance",
@@ -452,36 +482,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!2eRU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2238c3cd-bc53-4de8-9141-9103634ca63d_1672x941.png",
       "publishedAt": "2026-11-24T12:44:30.000Z",
       "excerpt": "Apparently, even East Tennessee is not safe?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-wikipedias-defamation-of-robert-malone",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Wikipedia’s Defamation of Robert Malone",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/wikipedias-defamation-of-robert-malone",
-      "image": "https://substackcdn.com/image/fetch/$s_!Z1KA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4cdb2e1-4a89-42c8-bfd5-4cbc632a45b7_1536x1024.png",
-      "publishedAt": "2026-11-23T14:44:29.000Z",
-      "excerpt": "A Deep Dive into Editorial Bias, Censorship, and Reputational Harm",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-sunday-strip-demon-spawn",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Sunday Strip: Demon Spawn",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/sunday-strip-demon-spawn",
-      "image": "https://substackcdn.com/image/fetch/$s_!K1Ho!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ab54d91-5e8c-4f46-9867-8ca9197f1c22_852x736.png",
-      "publishedAt": "2026-11-22T16:45:16.000Z",
-      "excerpt": "Do slugs, Teslas and incubus walk among us?",
       "categories": [
         "commentary"
       ]
