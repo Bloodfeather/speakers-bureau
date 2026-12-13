@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:41:03.807Z",
+  "generatedAt": "2026-12-13T21:47:15.293Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-resist-the-darkness",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Resist the Darkness",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/resist-the-darkness",
+      "image": "https://substackcdn.com/image/fetch/$s_!cHdd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5139da1-49d7-477d-9beb-684261f2b105_590x880.png",
+      "publishedAt": "2026-12-13T21:30:01.000Z",
+      "excerpt": "Last night, Jill and I watched “White Christmas”.",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-sunday-strip-republican-in-name-only",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Sunday Strip: Republican in Name Only -",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/sunday-strip-republican-in-name-only",
+      "image": "https://substackcdn.com/image/fetch/$s_!WQH5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf86969a-7350-4cab-8fa8-bfefd7909fcc_600x750.png",
+      "publishedAt": "2026-12-13T16:31:28.000Z",
+      "excerpt": "Rinos rule",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-the-hand-that-rocks-the-cradle-is",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "The Hand That Rocks the Cradle Is Rising",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/the-hand-that-rocks-the-cradle-is",
+      "image": "https://substackcdn.com/image/fetch/$s_!c9An!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d631e49-a0cc-4a83-9fde-56866925c3aa_856x668.png",
+      "publishedAt": "2026-12-12T16:58:08.000Z",
+      "excerpt": "America’s mothers have had enough",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-we-taught-the-cia-all-it-knows",
       "sourceId": "malone",
@@ -437,51 +482,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!fH1B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49e18ffa-c69a-40dc-adfc-e0c7a0161618_1536x1024.png",
       "publishedAt": "2026-11-27T15:28:44.000Z",
       "excerpt": "when the turkey walks free",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-homesteading-thanksgiving-and-memories",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Homesteading: Thanksgiving and Memories of Home",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/homesteading-thanksgiving-and-memories",
-      "image": "https://substackcdn.com/image/fetch/$s_!72GD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe96c3ed7-2a83-419b-b576-6dbc018a8ac3_1756x1224.png",
-      "publishedAt": "2026-11-26T15:23:12.000Z",
-      "excerpt": "Giving thanks for so many gifts over time",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-the-chronic-rebellion-setting-the",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "The Chronic Rebellion: Setting the Historical Record Straight",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/the-chronic-rebellion-setting-the",
-      "image": "https://substackcdn.com/image/fetch/$s_!mIbz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb717259e-e333-4cdc-82ce-2df3e3b98fdc_1080x1080.png",
-      "publishedAt": "2026-11-25T14:22:01.000Z",
-      "excerpt": "A new book from the Brownstone Institute offering a comprehensive accounting of MAHA",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-godzilla-el-nino-is-coming-for-you",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Godzilla El Niño Is Coming for You",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/godzilla-el-nino-is-coming-for-you",
-      "image": "https://substackcdn.com/image/fetch/$s_!2eRU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2238c3cd-bc53-4de8-9141-9103634ca63d_1672x941.png",
-      "publishedAt": "2026-11-24T12:44:30.000Z",
-      "excerpt": "Apparently, even East Tennessee is not safe?",
       "categories": [
         "commentary"
       ]
