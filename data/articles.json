@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:47:15.293Z",
+  "generatedAt": "2026-12-16T08:41:53.413Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-how-to-escape-obamacare-and-reclaim",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "How to Escape Obamacare and Reclaim the Physician-Patient Relationship.",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/how-to-escape-obamacare-and-reclaim",
+      "image": "https://substackcdn.com/image/fetch/$s_!pdwD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5e2a149-49c9-4602-84e3-d0bd67def682_2196x1246.png",
+      "publishedAt": "2026-12-15T16:20:26.000Z",
+      "excerpt": "What If Health Insurance Were Actually Insurance?",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-how-do-you-win-after-you-lose",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "How Do You Win After You Lose?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/how-do-you-win-after-you-lose",
+      "image": "https://substackcdn.com/image/fetch/$s_!0E7t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5859e481-e3f4-48a5-865c-0e912bf4256b_1400x788.png",
+      "publishedAt": "2026-12-14T20:01:15.000Z",
+      "excerpt": "What the first Christians, a Culpeper jail and Friedrich Hayek suggest for Virginia conservatives after November",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-a-call-to-action-defending-the-scientific",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "A Call to Action: Defending the Scientific Definition of Ultra-Processed Foods and How We Can Make Our Voices Heard",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/a-call-to-action-defending-the-scientific",
+      "image": "https://substackcdn.com/image/fetch/$s_!zrtu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd832d3f5-42e4-4d27-8c27-c4ef6e2d8593_1673x940.png",
+      "publishedAt": "2026-12-14T15:10:47.000Z",
+      "excerpt": "Public comments on the FDA’s ultraprocessed foods definition is now open",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-resist-the-darkness",
       "sourceId": "malone",
@@ -437,51 +482,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!omRI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cb928ae-4bd3-4a37-a7f2-f9dacbeb537c_1672x941.png",
       "publishedAt": "2026-11-30T17:10:16.000Z",
       "excerpt": "Lessons learned along the way: The Price and Benefits of Independence",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-sunday-strip-youll-shoot-your-eye",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Sunday Strip: “You’ll shoot your eye out”",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/sunday-strip-youll-shoot-your-eye",
-      "image": "https://substackcdn.com/image/fetch/$s_!KoG1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4405a72f-7f80-4685-9ed4-1c8cb44e53b7_1536x1024.png",
-      "publishedAt": "2026-11-29T16:10:28.000Z",
-      "excerpt": "The modern mythos of Xmas",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-well-being-is-pneumonia-still-the",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Well Being: Is Pneumonia Still the Old Man’s Friend?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/well-being-is-pneumonia-still-the",
-      "image": "https://substackcdn.com/image/fetch/$s_!OmZP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dfb1832-4261-49f7-8127-92b14b6d90e5_1672x941.png",
-      "publishedAt": "2026-11-28T13:07:04.000Z",
-      "excerpt": "Who decides end-of-life care for the elderly?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-friday-funnies-all-stuffed-up",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Friday Funnies: All Stuffed Up",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/friday-funnies-all-stuffed-up",
-      "image": "https://substackcdn.com/image/fetch/$s_!fH1B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49e18ffa-c69a-40dc-adfc-e0c7a0161618_1536x1024.png",
-      "publishedAt": "2026-11-27T15:28:44.000Z",
-      "excerpt": "when the turkey walks free",
       "categories": [
         "commentary"
       ]
