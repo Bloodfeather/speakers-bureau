@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:41:53.413Z",
+  "generatedAt": "2026-12-17T22:15:35.140Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-why-is-the-aap-recommending-an-extra",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Why Is the AAP Recommending an Extra Measles Shot for Some Babies?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/why-is-the-aap-recommending-an-extra",
+      "image": "https://substackcdn.com/image/fetch/$s_!iXXK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F988fae06-8620-427e-a435-63941283ec46_1724x962.png",
+      "publishedAt": "2026-12-17T17:30:43.000Z",
+      "excerpt": "Infants inherit less protection than their grandparents did. No one outside the Academy reviewed the response.",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-the-senior-fda-scientists-who-challenged",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "The Senior FDA Scientists Who Challenged CBER",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/the-senior-fda-scientists-who-challenged",
+      "image": "https://substackcdn.com/image/fetch/$s_!SPms!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80dba6bb-d4d8-4378-98fd-c0ec4c2dc5b7_2110x1186.png",
+      "publishedAt": "2026-12-16T20:17:34.000Z",
+      "excerpt": "A standing weekly room of senior FDA scientists, independent of the center that ran the mRNA vaccine review. Johnson’s December 15 release confirms what we were seeing.",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-how-to-escape-obamacare-and-reclaim",
       "sourceId": "malone",
@@ -454,36 +484,6 @@
       "excerpt": "To get a reminder to watch the new video, click the video below, then click “Notify Me.” If you haven’t yet, please subscribe to our YouTube channel.",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-homesteading-emu-watch",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Homesteading: Emu Watch",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/homesteading-emu-watch",
-      "image": "https://substackcdn.com/image/fetch/$s_!N12H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F330c02d0-28ba-469f-85ab-1793fdba2bf7_1480x1114.png",
-      "publishedAt": "2026-12-01T14:58:44.000Z",
-      "excerpt": "Foxes guarding the hen house",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-five-years-of-substack-seven-years",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Five Years of Substack, Seven Years of Upheaval",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/five-years-of-substack-seven-years",
-      "image": "https://substackcdn.com/image/fetch/$s_!omRI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cb928ae-4bd3-4a37-a7f2-f9dacbeb537c_1672x941.png",
-      "publishedAt": "2026-11-30T17:10:16.000Z",
-      "excerpt": "Lessons learned along the way: The Price and Benefits of Independence",
-      "categories": [
-        "commentary"
       ]
     },
     {
