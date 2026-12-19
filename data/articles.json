@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:15:35.140Z",
+  "generatedAt": "2026-12-19T05:27:19.372Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-spartanburgs-data-center-debate-residents",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "Spartanburg's Data Center Debate: Residents on Water, Pollution, and Transparency",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/spartanburgs-data-center-debate-residents",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/6gg8OLkEqO8",
+      "publishedAt": "2026-12-18T17:38:19.000Z",
+      "excerpt": "Uncovering the Data Center Controversy in Spartanburg",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-friday-funnies-a-dnc-blue-christmas",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Friday Funnies: A DNC Blue Christmas",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/friday-funnies-a-dnc-blue-christmas",
+      "image": "https://substackcdn.com/image/fetch/$s_!fD9d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57630442-33fb-429b-90af-00fa460f7f9a_1440x1434.png",
+      "publishedAt": "2026-12-18T17:09:47.000Z",
+      "excerpt": "Throat clearing incoming in 3, 2, 1.....",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-why-is-the-aap-recommending-an-extra",
       "sourceId": "malone",
@@ -457,21 +487,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-ai-and-the-erosion-of-the-physician",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "AI and the Erosion of the Physician-Patient Relationship",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/ai-and-the-erosion-of-the-physician",
-      "image": "https://substackcdn.com/image/fetch/$s_!z01w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F197eda5c-a87e-455d-90e4-c56a2d013579_2464x1472.png",
-      "publishedAt": "2026-12-02T17:10:39.000Z",
-      "excerpt": "Corporate AI: Control Without Consent or Accountability",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-new-video-airing-soon-goethe-the",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -647,21 +662,6 @@
       "image": null,
       "publishedAt": "2026-10-21T16:03:43.000Z",
       "excerpt": "South Carolina Republican politics is being run like a machine, and Barry Sanders says the fix starts with exposing who’s really in charge.",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-equal-protection-south-carolina-president",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "Equal Protection South Carolina President Mark Corral Encourages Patriots To Call State Legislators",
-      "dek": null,
-      "author": "United Patriots Alliance",
-      "url": "https://unitedpatriotsalliance.substack.com/p/equal-protection-south-carolina-president",
-      "image": null,
-      "publishedAt": "2026-10-21T15:02:01.000Z",
-      "excerpt": "Equal Protection South Carolina website: https://www.equalprotectionsc.org/",
       "categories": [
         "news"
       ]
