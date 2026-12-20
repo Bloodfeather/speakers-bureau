@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:27:19.372Z",
+  "generatedAt": "2026-12-20T12:27:16.476Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-killing-christmas-when-did-ugly-become",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Killing Christmas: When Did Ugly Become the Official Aesthetic?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/killing-christmas-when-did-ugly-become",
+      "image": "https://substackcdn.com/image/fetch/$s_!iF1Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f7e2147-ca89-42ce-9b1f-af1fa5a211dc_1672x941.png",
+      "publishedAt": "2026-12-19T19:26:50.000Z",
+      "excerpt": "From disappearing Christmas carols to hideous hotel artwork, who decided that beauty and tradition needed to be replaced?",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "unitedpatriotsalliance-substack-com-p-spartanburgs-data-center-debate-residents",
       "sourceId": "unitedpatriotsalliance",
@@ -452,21 +467,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!Ju2J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3544d806-ef12-49ed-94f8-9f4d359d09c8_1672x941.png",
       "publishedAt": "2026-12-03T20:40:10.000Z",
       "excerpt": "The Business of MAHA™: Follow the Money",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-hhs-and-usda-are-redefining-ultra",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "HHS and USDA Are Redefining Ultra-Processed Foods at the Expense of America's Health",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/hhs-and-usda-are-redefining-ultra",
-      "image": "https://substackcdn.com/image/fetch/$s_!el5o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F933fcece-165c-4984-8087-58e7dcd5d8e0_3132x1796.png",
-      "publishedAt": "2026-12-03T17:04:16.000Z",
-      "excerpt": "How industry lobbying, regulatory loopholes and a new government definition will undermine the promise of MAHA.",
       "categories": [
         "commentary"
       ]
