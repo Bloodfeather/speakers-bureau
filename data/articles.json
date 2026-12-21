@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:27:16.476Z",
+  "generatedAt": "2026-12-21T15:40:04.339Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "unitedpatriotsalliance-substack-com-p-myrtle-beachs-chamber-of-commerce",
+      "sourceId": "unitedpatriotsalliance",
+      "sourceName": "United Patriots Alliance News",
+      "title": "Myrtle Beach’s Chamber of Commerce: Taxpayer Money, PACs, and Political Influence",
+      "dek": null,
+      "author": "United Patriots Alliance",
+      "url": "https://unitedpatriotsalliance.substack.com/p/myrtle-beachs-chamber-of-commerce",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/340_m_0oA08",
+      "publishedAt": "2026-12-21T14:44:38.000Z",
+      "excerpt": "Unpacking Myrtle Beach’s Chamber of Commerce Controversy",
+      "categories": [
+        "news"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-sunday-strip-are-you-ready",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Sunday Strip: Are You Ready?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/sunday-strip-are-you-ready",
+      "image": "https://substackcdn.com/image/fetch/$s_!Oe1K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F325e9e77-d115-4333-973c-fedb3b3236c4_1040x942.png",
+      "publishedAt": "2026-12-20T17:38:39.000Z",
+      "excerpt": "Long story, John....",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-killing-christmas-when-did-ugly-become",
       "sourceId": "malone",
@@ -457,21 +487,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-follow-the-money-inside-maha-actions",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Follow the Money: Inside MAHA Action's First Tax Return",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/follow-the-money-inside-maha-actions",
-      "image": "https://substackcdn.com/image/fetch/$s_!Ju2J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3544d806-ef12-49ed-94f8-9f4d359d09c8_1672x941.png",
-      "publishedAt": "2026-12-03T20:40:10.000Z",
-      "excerpt": "The Business of MAHA™: Follow the Money",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-live-at-6pm-the-illuminati-aspen",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -647,21 +662,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!dCff!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc466f794-d2ef-4a76-b8cf-b8d2b77527f2_1084x724.jpeg",
       "publishedAt": "2026-11-02T19:18:01.000Z",
       "excerpt": "The man behind the Norman write-in speaks out",
-      "categories": [
-        "news"
-      ]
-    },
-    {
-      "id": "unitedpatriotsalliance-substack-com-p-south-carolina-gop-is-being-run-like",
-      "sourceId": "unitedpatriotsalliance",
-      "sourceName": "United Patriots Alliance News",
-      "title": "South Carolina GOP Is Being Run Like a Crime Syndicate",
-      "dek": null,
-      "author": "United Patriots Alliance",
-      "url": "https://unitedpatriotsalliance.substack.com/p/south-carolina-gop-is-being-run-like",
-      "image": null,
-      "publishedAt": "2026-10-21T16:03:43.000Z",
-      "excerpt": "South Carolina Republican politics is being run like a machine, and Barry Sanders says the fix starts with exposing who’s really in charge.",
       "categories": [
         "news"
       ]
