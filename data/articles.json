@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:40:04.339Z",
+  "generatedAt": "2026-12-22T23:12:35.933Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-well-being-when-christmas-hurts",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Well being: When Christmas Hurts",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/well-being-when-christmas-hurts",
+      "image": "https://substackcdn.com/image/fetch/$s_!uuk9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadf95c8e-4c06-4352-b1f2-947d91de464d_2282x1690.png",
+      "publishedAt": "2026-12-22T14:44:32.000Z",
+      "excerpt": "On loss, loneliness, and the importance of reaching beyond ourselves.",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-manufacturing-a-monster-nick-fuentes",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Manufacturing a Monster: Nick Fuentes and the War on JD Vance",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/manufacturing-a-monster-nick-fuentes",
+      "image": "https://substackcdn.com/image/fetch/$s_!IVbo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff00b697a-7fbe-4d08-8933-720de0190a08_3280x1854.png",
+      "publishedAt": "2026-12-21T18:30:31.000Z",
+      "excerpt": "How the mainstream media elevated an obscure extremist and turned him into a weapon against American conservatism.",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "unitedpatriotsalliance-substack-com-p-myrtle-beachs-chamber-of-commerce",
       "sourceId": "unitedpatriotsalliance",
@@ -442,21 +472,6 @@
       ]
     },
     {
-      "id": "www-malone-news-p-mrna-vaccines-and-the-erosion-of",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "mRNA Vaccines and the Erosion of FDA Regulatory Integrity",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/mrna-vaccines-and-the-erosion-of",
-      "image": "https://substackcdn.com/image/fetch/$s_!TRVD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2264927b-f29c-4684-83c2-d65d21b420e7_3104x1796.png",
-      "publishedAt": "2026-12-04T21:23:37.000Z",
-      "excerpt": "Undisclosed quality standards, financial conflicts of interest, and the urgent need for retrospective accountability.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
       "id": "unitedpatriotsalliance-substack-com-p-james-perloff-on-cyberattacks-iran",
       "sourceId": "unitedpatriotsalliance",
       "sourceName": "United Patriots Alliance News",
@@ -469,21 +484,6 @@
       "excerpt": "Unpacking Shadows of Power with James Perloff",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-friday-funnies-hacknot-hacked",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Friday Funnies: Hacked/Not Hacked -",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/friday-funnies-hacknot-hacked",
-      "image": "https://substackcdn.com/image/fetch/$s_!Z--f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31cefbcc-2435-4b25-81b3-c3e8760124f3_832x746.png",
-      "publishedAt": "2026-12-04T15:47:10.000Z",
-      "excerpt": "Just ask the AI.",
-      "categories": [
-        "commentary"
       ]
     },
     {
