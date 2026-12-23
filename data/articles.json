@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:12:35.933Z",
+  "generatedAt": "2026-12-23T23:07:32.803Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-the-grown-up-alternative",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "The Grown-Up Alternative",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/the-grown-up-alternative",
+      "image": "https://substackcdn.com/image/fetch/$s_!AH_s!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4d3e27a-e34d-4fd2-b69c-75efa71a20d7_2322x1300.png",
+      "publishedAt": "2026-12-23T16:14:00.000Z",
+      "excerpt": "What a mature democracy could do instead of relying on propaganda, censorship, and the engineering of consent to govern.",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-well-being-when-christmas-hurts",
       "sourceId": "malone",
@@ -437,21 +452,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!PHtH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F958a8c33-9f2c-4b2a-a1ad-5e5b102cbab0_898x476.png",
       "publishedAt": "2026-12-06T14:59:50.000Z",
       "excerpt": "The Battle Over John Wayne",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-absolutely-fabulous-joanna-lumleys",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Absolutely Fabulous: Joanna Lumley’s Travelogues",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/absolutely-fabulous-joanna-lumleys",
-      "image": "https://substackcdn.com/image/fetch/$s_!I5ZI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4cc0ff3d-cbe6-407b-a5f1-7fb7db976ac0_1752x897.png",
-      "publishedAt": "2026-12-05T16:35:39.000Z",
-      "excerpt": "Television Worth Watching - A Lifetime of Adventure",
       "categories": [
         "commentary"
       ]
