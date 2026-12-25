@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:07:32.803Z",
+  "generatedAt": "2026-12-25T06:12:56.655Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-a-christmas-eve-win-for-maha",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "A Christmas Eve Win for MAHA?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/a-christmas-eve-win-for-maha",
+      "image": "https://substackcdn.com/image/fetch/$s_!nsdp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e06aaca-6c77-4b22-b38d-a88eb6c4a8e7_5712x4284.heic",
+      "publishedAt": "2026-12-24T15:59:52.000Z",
+      "excerpt": "Trump accelerates pesticide safety reviews as Congress doubles down on industrial agriculture.",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-the-grown-up-alternative",
       "sourceId": "malone",
@@ -439,21 +454,6 @@
       "excerpt": "Understanding South Carolina’s Parental Rights Bill",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-sunday-strip-the-good-the-bad-and",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Sunday Strip: The Good, the Bad and the Woke:",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/sunday-strip-the-good-the-bad-and",
-      "image": "https://substackcdn.com/image/fetch/$s_!PHtH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F958a8c33-9f2c-4b2a-a1ad-5e5b102cbab0_898x476.png",
-      "publishedAt": "2026-12-06T14:59:50.000Z",
-      "excerpt": "The Battle Over John Wayne",
-      "categories": [
-        "commentary"
       ]
     },
     {
