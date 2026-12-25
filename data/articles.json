@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:12:56.655Z",
+  "generatedAt": "2026-12-25T22:59:41.539Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-friday-funnies-happy-christmas",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Friday Funnies: Happy Christmas",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/friday-funnies-happy-christmas",
+      "image": "https://substackcdn.com/image/fetch/$s_!gqDL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd73ed703-1b84-4b03-a2f2-a88ba4e3445a_1674x939.png",
+      "publishedAt": "2026-12-25T17:10:33.000Z",
+      "excerpt": "Gratitude",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-a-christmas-eve-win-for-maha",
       "sourceId": "malone",
@@ -409,21 +424,6 @@
       "excerpt": "Uniting for Life: The Call for Abortion Abolition in South Carolina",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-americas-censorship-machine",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "America’s Censorship Machine",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/americas-censorship-machine",
-      "image": "https://substackcdn.com/image/fetch/$s_!YDlQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb7b8175-418e-4539-ace0-9d0453358c66_1672x941.png",
-      "publishedAt": "2026-12-08T16:53:19.000Z",
-      "excerpt": "Seven years of government surveillance, taxpayer-funded propaganda, political profiling and the pursuit of justice.",
-      "categories": [
-        "commentary"
       ]
     },
     {
