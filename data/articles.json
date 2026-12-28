@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:52:43.685Z",
+  "generatedAt": "2026-12-28T06:49:39.199Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,21 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-sunday-strip-long-live-amelia",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Sunday Strip: Long Live Amelia",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/sunday-strip-long-live-amelia",
+      "image": "https://substackcdn.com/image/fetch/$s_!XcLE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7d4ea0a-3fcd-4dec-9352-ce56fe9f8c91_1184x874.png",
+      "publishedAt": "2026-12-27T16:19:34.000Z",
+      "excerpt": "The international symbol for traditional values",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-american-youth-have-turned-abandoning",
       "sourceId": "malone",
@@ -394,21 +409,6 @@
       "excerpt": "Understanding the Parental Rights Bill: Insights from Amanda Hovis",
       "categories": [
         "news"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-the-dario-psyop-welcome-to-the-new",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "The Dario Psyop - Welcome to the New Normal",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/the-dario-psyop-welcome-to-the-new",
-      "image": "https://substackcdn.com/image/fetch/$s_!8Ugx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3241f300-ad74-4042-b2be-2d99a4e98af4_994x800.png",
-      "publishedAt": "2026-12-10T15:01:49.000Z",
-      "excerpt": "“And You May Ask Yourself, Well, How Did We Get Here???”",
-      "categories": [
-        "commentary"
       ]
     },
     {
