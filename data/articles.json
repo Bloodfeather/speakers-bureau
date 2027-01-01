@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:39:41.162Z",
+  "generatedAt": "2027-01-01T19:56:02.186Z",
   "articleCount": 69,
   "sourceCount": 5,
   "duplicateCount": 0,
@@ -66,6 +66,66 @@
     }
   ],
   "articles": [
+    {
+      "id": "www-malone-news-p-friday-funnies-goat-rope",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Friday Funnies: Goat Rope",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/friday-funnies-goat-rope",
+      "image": "https://substackcdn.com/image/fetch/$s_!63t8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8df59d7-2180-4dd0-a156-306d7bdaf727_776x760.png",
+      "publishedAt": "2027-01-01T16:09:01.000Z",
+      "excerpt": "Capra incoming",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-containing-expansionist-islamism",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Containing Expansionist Islamism",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/containing-expansionist-islamism",
+      "image": "https://substackcdn.com/image/fetch/$s_!3Vv3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F254b74ab-1bc3-44e5-b0d9-66acdd6695d8_1672x941.png",
+      "publishedAt": "2026-12-31T17:27:23.000Z",
+      "excerpt": "The intersection of religious doctrine, demographics, and political power",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-most-of-maha-is-still-a-proposal",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Most of MAHA Is Still a Proposal",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/most-of-maha-is-still-a-proposal",
+      "image": "https://substackcdn.com/image/fetch/$s_!jASE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6694ad8-660c-4a2d-aa84-9698ec57cfa8_2698x1512.png",
+      "publishedAt": "2026-12-30T21:35:28.000Z",
+      "excerpt": "What Washington has finished, and what it hasn’t",
+      "categories": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "www-malone-news-p-who-gets-to-audit-the-powerful",
+      "sourceId": "malone",
+      "sourceName": "Malone News",
+      "title": "Who Gets to Audit the Powerful?",
+      "dek": null,
+      "author": "Dr. Robert W. Malone",
+      "url": "https://www.malone.news/p/who-gets-to-audit-the-powerful",
+      "image": "https://substackcdn.com/image/fetch/$s_!qZyx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1776705-98e2-4224-98af-a20088092a70_1312x734.png",
+      "publishedAt": "2026-12-30T14:08:37.000Z",
+      "excerpt": "Democratizing Verification: An Alternative to the Dark Enlightenment",
+      "categories": [
+        "commentary"
+      ]
+    },
     {
       "id": "www-malone-news-p-how-socialism-is-capturing-americas",
       "sourceId": "malone",
@@ -332,66 +392,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!pdwD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5e2a149-49c9-4602-84e3-d0bd67def682_2196x1246.png",
       "publishedAt": "2026-12-15T16:20:26.000Z",
       "excerpt": "What If Health Insurance Were Actually Insurance?",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-how-do-you-win-after-you-lose",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "How Do You Win After You Lose?",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/how-do-you-win-after-you-lose",
-      "image": "https://substackcdn.com/image/fetch/$s_!0E7t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5859e481-e3f4-48a5-865c-0e912bf4256b_1400x788.png",
-      "publishedAt": "2026-12-14T20:01:15.000Z",
-      "excerpt": "What the first Christians, a Culpeper jail and Friedrich Hayek suggest for Virginia conservatives after November",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-a-call-to-action-defending-the-scientific",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "A Call to Action: Defending the Scientific Definition of Ultra-Processed Foods and How We Can Make Our Voices Heard",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/a-call-to-action-defending-the-scientific",
-      "image": "https://substackcdn.com/image/fetch/$s_!zrtu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd832d3f5-42e4-4d27-8c27-c4ef6e2d8593_1673x940.png",
-      "publishedAt": "2026-12-14T15:10:47.000Z",
-      "excerpt": "Public comments on the FDA’s ultraprocessed foods definition is now open",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-resist-the-darkness",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Resist the Darkness",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/resist-the-darkness",
-      "image": "https://substackcdn.com/image/fetch/$s_!cHdd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5139da1-49d7-477d-9beb-684261f2b105_590x880.png",
-      "publishedAt": "2026-12-13T21:30:01.000Z",
-      "excerpt": "Last night, Jill and I watched “White Christmas”.",
-      "categories": [
-        "commentary"
-      ]
-    },
-    {
-      "id": "www-malone-news-p-sunday-strip-republican-in-name-only",
-      "sourceId": "malone",
-      "sourceName": "Malone News",
-      "title": "Sunday Strip: Republican in Name Only -",
-      "dek": null,
-      "author": "Dr. Robert W. Malone",
-      "url": "https://www.malone.news/p/sunday-strip-republican-in-name-only",
-      "image": "https://substackcdn.com/image/fetch/$s_!WQH5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf86969a-7350-4cab-8fa8-bfefd7909fcc_600x750.png",
-      "publishedAt": "2026-12-13T16:31:28.000Z",
-      "excerpt": "Rinos rule",
       "categories": [
         "commentary"
       ]
